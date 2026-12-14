@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/daepa-logo-complete-dark.svg">
-    <img src="assets/daepa-logo-complete-light.svg" alt="Daepa — Give. Guard." width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/daepa-logo-complete-dark.svg">
+    <img src="../assets/daepa-logo-complete-light.svg" alt="Daepa — Give. Guard." width="360">
   </picture>
 </p>
 
