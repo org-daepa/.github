@@ -1,0 +1,147 @@
+{
+  "brand": {
+    "name": "Daepa",
+    "wordmark": "DAEPA",
+    "tagline": "Give. Guard.",
+    "website": "https://Daepa.org",
+    "description": "Independent initiative dedicated to the development and organisation of shared and interoperable knowledge, resources and standards."
+  },
+  "colors": {
+    "heritageGold": {
+      "name": "Heritage Gold",
+      "hex": "#D4A647",
+      "cssVariable": "--daepa-gold",
+      "role": "Signature emblem fill"
+    },
+    "deepNavy": {
+      "name": "Deep Navy",
+      "hex": "#17283A",
+      "cssVariable": "--daepa-navy",
+      "role": "Primary text, dark surfaces and light-theme emblem edge"
+    },
+    "warmIvory": {
+      "name": "Warm Ivory",
+      "hex": "#F7F5EF",
+      "cssVariable": "--daepa-ivory",
+      "role": "Preferred light surface and dark-theme type"
+    },
+    "slateGrey": {
+      "name": "Slate Grey",
+      "hex": "#64717C",
+      "cssVariable": "--daepa-slate",
+      "role": "Secondary text"
+    },
+    "mutedTeal": {
+      "name": "Muted Teal",
+      "hex": "#367F79",
+      "cssVariable": "--daepa-teal",
+      "role": "Optional supporting accent"
+    },
+    "white": {
+      "name": "White",
+      "hex": "#FFFFFF",
+      "cssVariable": "--daepa-white",
+      "role": "Monochrome reversed mark"
+    }
+  },
+  "typography": {
+    "family": "Lato",
+    "designer": "Łukasz Dziedzic",
+    "license": "SIL Open Font License 1.1",
+    "licenseIdentifier": "OFL-1.1",
+    "licenseFile": "fonts/OFL.txt",
+    "wordmark": {
+      "family": "Daepa Lato",
+      "weight": 900,
+      "name": "Lato Black",
+      "fontFile": "fonts/Lato-Black.ttf",
+      "rendering": "Outlined vector paths in SVG lockups"
+    },
+    "tagline": {
+      "family": "Daepa Lato",
+      "weight": 700,
+      "name": "Lato Bold",
+      "fontFile": "fonts/Lato-Bold.ttf"
+    },
+    "headings": {
+      "family": "Daepa Lato",
+      "weight": 700,
+      "name": "Lato Bold",
+      "fontFile": "fonts/Lato-Bold.ttf"
+    },
+    "body": {
+      "family": "Daepa Lato",
+      "weight": 400,
+      "name": "Lato Regular",
+      "fontFile": "fonts/Lato-Regular.ttf"
+    },
+    "redistributionNote": "Font files are supplied unmodified with the complete OFL text. Font software may not be sold by itself; the Reserved Font Name Lato applies to modified derivatives."
+  },
+  "emblem": {
+    "construction": "Hollow regular dodecagonal ring, with three 30-degree side sections subtracted.",
+    "outerContour": "12 equal-length edges",
+    "innerContour": "12 equal-length edges (regular concentric dodecagon)",
+    "removedSectionNormals": [
+      "2 o’clock",
+      "6 o’clock",
+      "10 o’clock"
+    ],
+    "remainingArcs": 3,
+    "sectionsPerArc": 3,
+    "ringThicknessChange": 0.23,
+    "ringThicknessFactor": 1.23,
+    "contrastingBorderRatio": 0.1,
+    "lightTheme": {
+      "fill": "#D4A647",
+      "edge": "#17283A",
+      "wordmark": "#17283A",
+      "surface": "#F7F5EF"
+    },
+    "darkTheme": {
+      "fill": "#D4A647",
+      "edge": "#D4A647",
+      "edgeTreatment": "Border is same gold and merges into the gold silhouette",
+      "wordmark": "#F7F5EF",
+      "surface": "#17283A"
+    }
+  },
+  "themeClasses": {
+    "light": "theme-light",
+    "dark": "theme-dark"
+  },
+  "css": {
+    "file": "assets/daepa-brand.css",
+    "siteFile": "assets/daepa-site.css",
+    "scriptFile": "assets/daepa-site.js",
+    "svgIntegration": "SVG masters remain beside daepa-brand.css and retain presentation-attribute fallbacks."
+  },
+  "minimumUsage": {
+    "horizontalLogoWidthPx": 160,
+    "printWidthMm": 32,
+    "emblemSizePx": 16,
+    "emblemPrintMm": 6,
+    "taglineMinimumWidthPx": 180,
+    "clearSpace": "At least one-half of the emblem outer diameter"
+  },
+  "deliverables": {
+    "completeLogoLight": "daepa-logo-complete-light.svg",
+    "completeLogoDark": "daepa-logo-complete-dark.svg",
+    "standaloneWordmarkLight": "daepa-logo-standalone-light.svg",
+    "standaloneWordmarkDark": "daepa-logo-standalone-dark.svg",
+    "emblemLight": "daepa-emblem-light.svg",
+    "emblemDark": "daepa-emblem-dark.svg",
+    "guidelinesPdf": "daepa-brand-guidelines.pdf",
+    "guidelinesOpenDocument": "daepa-brand-guidelines.odt",
+    "brandTokensJson": "daepa-brand.json",
+    "brandCss": "daepa-brand.css",
+    "identityPreviewSvg": "daepa-identity-preview.svg",
+    "identityPreviewPng": "daepa-identity-preview.png"
+  },
+  "webFonts": {
+    "regular": "assets/fonts/Lato-Regular.woff2",
+    "bold": "assets/fonts/Lato-Bold.woff2",
+    "black": "assets/fonts/Lato-Black.woff2",
+    "sourceTTFDirectory": "assets/fonts/source/",
+    "license": "assets/fonts/OFL.txt"
+  }
+}

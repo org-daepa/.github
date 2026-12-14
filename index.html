@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7F5EF">
+  <meta name="description" content="Daepa is an independent initiative for shared knowledge, resources and standards.">
+  <meta property="og:title" content="Daepa — Give. Guard.">
+  <meta property="og:description" content="Shared knowledge, resources and standards.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://daepa.org/">
+  <link rel="canonical" href="https://daepa.org/">
+  <link rel="icon" type="image/svg+xml" href="assets/daepa-emblem-light.svg">
+  <link rel="preload" href="assets/fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Lato-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/daepa-brand.css">
+  <link rel="stylesheet" href="assets/daepa-site.css">
+  <title>Daepa — Give. Guard.</title>
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('daepa-theme');
+        const preferred = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : preferred;
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    })();
+  </script>
+  <script src="assets/daepa-site.js" defer></script>
+</head>
+<body>
+  <a class="d-skip-link" href="#main">Skip to content</a>
+
+  <header class="d-container d-site-header">
+    <a class="d-brand" href="#top" aria-label="Daepa home">
+      <img class="d-brand__logo"
+           src="assets/daepa-logo-complete-light.svg"
+           data-theme-light="assets/daepa-logo-complete-light.svg"
+           data-theme-dark="assets/daepa-logo-complete-dark.svg"
+           alt="Daepa — Give. Guard."
+           width="205" height="70" fetchpriority="high">
+    </a>
+    <button class="d-button d-button--theme" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">Dark theme</button>
+  </header>
+
+  <main class="d-container d-site-main" id="main">
+    <div class="d-hero" id="top">
+      <div class="d-hero__copy">
+        <h1 class="d-hero__title">Shared knowledge, resources and standards.</h1>
+        <p class="d-hero__subtitle">Independent initiative</p>
+      </div>
+      <img class="d-hero__emblem"
+           src="assets/daepa-emblem-light.svg"
+           data-theme-light="assets/daepa-emblem-light.svg"
+           data-theme-dark="assets/daepa-emblem-dark.svg"
+           alt="" aria-hidden="true" width="176" height="176" decoding="async">
+    </div>
+
+    <div class="d-content-grid">
+      <section class="d-content-section" id="about" aria-labelledby="about-title">
+        <h2 class="d-content-section__title" id="about-title">About</h2>
+        <p class="d-content-section__body">Daepa develops and maintains shared knowledge, resources and standards, with an emphasis on access, consistency and interoperability.</p>
+      </section>
+      <section class="d-content-section" id="vision" aria-labelledby="vision-title">
+        <h2 class="d-content-section__title" id="vision-title">Vision</h2>
+        <p class="d-content-section__body">Knowledge and shared resources that remain open, dependable and available for continued use and development.</p>
+      </section>
+      <section class="d-content-section" id="mission" aria-labelledby="mission-title">
+        <h2 class="d-content-section__title" id="mission-title">Mission</h2>
+        <p class="d-content-section__body">To organise, standardise and preserve resources of common interest, and support their responsible use and maintenance.</p>
+      </section>
+      <section class="d-content-section" id="principles" aria-labelledby="principles-title">
+        <h2 class="d-content-section__title" id="principles-title">Principles</h2>
+        <ul class="d-principle-list">
+          <li>Openness</li><li>Integrity</li><li>Interoperability</li><li>Collaboration</li><li>Stewardship</li>
+        </ul>
+      </section>
+    </div>
+
+    <aside class="d-public-note" aria-label="Public work">
+      <p class="d-public-note__text">Public materials and current work are being organised on GitHub.</p>
+      <a class="d-button" href="https://github.com/org-daepa" target="_blank" rel="noopener noreferrer" aria-label="Find Daepa on GitHub">
+        <svg class="d-button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.333-5.467-5.931 0-1.31.468-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.911 1.235 3.221 0 4.61-2.807 5.628-5.479 5.922.43.372.823 1.102.823 2.222 0 1.604-.015 2.896-.015 3.286 0 .319.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        <span>Daepa on GitHub</span>
+      </a>
+    </aside>
+  </main>
+
+  <footer class="d-container d-site-footer">
+    <img class="d-footer-lockup"
+         src="assets/daepa-footer-lockup-light.svg"
+         data-theme-light="assets/daepa-footer-lockup-light.svg"
+         data-theme-dark="assets/daepa-footer-lockup-dark.svg"
+         alt="Daepa — Give. Guard."
+         width="560" height="95" loading="lazy" decoding="async">
+  </footer>
+</body>
+</html>

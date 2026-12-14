@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="daepa-brand.css"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="daepa-svg theme-dark" role="img" aria-labelledby="title desc">
+<title id="title">Daepa standard emblem - dark</title><desc id="desc">Same regular dodecagonal ring; solid gold including the border girth, for dark theme surfaces.</desc>
+<g class="emblem"><path class="emblem-segment" d="M 475.502,197.185 L 475.502,314.815 L 416.686,416.686 L 314.815,475.502 L 294.759,400.652 L 361.893,361.893 L 400.652,294.759 L 400.652,217.241 Z" style="--daepa-border-width:7.749;fill:#D4A647;stroke:#D4A647;stroke-width:3.567" fill="#D4A647" stroke="#D4A647" stroke-width="7.749" stroke-linejoin="miter" stroke-miterlimit="2"/>
+<path class="emblem-segment" d="M 197.185,475.502 L 95.314,416.686 L 36.498,314.815 L 36.498,197.185 L 111.348,217.241 L 111.348,294.759 L 150.107,361.893 L 217.241,400.652 Z" style="--daepa-border-width:7.749;fill:#D4A647;stroke:#D4A647;stroke-width:3.567" fill="#D4A647" stroke="#D4A647" stroke-width="7.749" stroke-linejoin="miter" stroke-miterlimit="2"/>
+<path class="emblem-segment" d="M 95.314,95.314 L 197.185,36.498 L 314.815,36.498 L 416.686,95.314 L 361.893,150.107 L 294.759,111.348 L 217.241,111.348 L 150.107,150.107 Z" style="--daepa-border-width:7.749;fill:#D4A647;stroke:#D4A647;stroke-width:3.567" fill="#D4A647" stroke="#D4A647" stroke-width="7.749" stroke-linejoin="miter" stroke-miterlimit="2"/></g>
+</svg>

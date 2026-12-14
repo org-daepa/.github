@@ -1,0 +1,32 @@
+/* DAEPA BRAND SYSTEM — reusable web and SVG styling. Keep beside the SVG masters. */
+@font-face { font-family: "Daepa Lato"; src: url("fonts/Lato-Regular.woff2") format("woff2"), url("fonts/source/Lato-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Daepa Lato"; src: url("fonts/Lato-Bold.woff2") format("woff2"), url("fonts/source/Lato-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Daepa Lato"; src: url("fonts/Lato-Black.woff2") format("woff2"), url("fonts/source/Lato-Black.ttf") format("truetype"); font-weight: 900; font-style: normal; font-display: swap; }
+:root {
+  --daepa-gold: #D4A647;
+  --daepa-navy: #17283A;
+  --daepa-ivory: #F7F5EF;
+  --daepa-slate: #64717C;
+  --daepa-teal: #367F79;
+  --daepa-white: #FFFFFF;
+  --daepa-ring-girth-factor: 1.23;
+  --daepa-contrast-border-factor: 0.10;
+  --daepa-border-width: 3.567px; /* 10% of the 35.67-unit horizontal logo ring */
+  --daepa-font-family: "Daepa Lato", "Lato", Arial, sans-serif;
+  --daepa-wordmark-weight: 900;
+  --daepa-tagline-weight: 700;
+  --daepa-body-weight: 400;
+}
+.theme-light { --daepa-emblem-edge: var(--daepa-navy); --daepa-wordmark: var(--daepa-navy); --daepa-tagline: var(--daepa-navy); }
+.theme-dark { --daepa-emblem-edge: var(--daepa-gold); --daepa-wordmark: var(--daepa-ivory); --daepa-tagline: var(--daepa-ivory); }
+.theme-light .emblem-segment { fill: var(--daepa-gold); stroke: var(--daepa-emblem-edge); }
+.theme-dark .emblem-segment { fill: var(--daepa-gold); stroke: var(--daepa-emblem-edge); }
+.theme-light .wordmark { fill: var(--daepa-wordmark); } .theme-dark .wordmark { fill: var(--daepa-wordmark); }
+.theme-light .tagline { fill: var(--daepa-tagline); } .theme-dark .tagline { fill: var(--daepa-tagline); }
+.theme-light .preview-surface { fill: var(--daepa-ivory); }
+.theme-dark .preview-surface { fill: var(--daepa-navy); }
+.theme-light .preview-label { fill: var(--daepa-slate); }
+.theme-dark .preview-label { fill: var(--daepa-ivory); }
+.daepa-wordmark { font-family: var(--daepa-font-family); font-weight: var(--daepa-wordmark-weight); letter-spacing: -0.015em; }
+.daepa-tagline { font-family: var(--daepa-font-family); font-weight: var(--daepa-tagline-weight); letter-spacing: 0.015em; }
+.daepa-body { font-family: var(--daepa-font-family); font-weight: var(--daepa-body-weight); }

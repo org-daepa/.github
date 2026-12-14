@@ -1,0 +1,19 @@
+{
+  "package": "Daepa Website Deployment",
+  "version": "1.0",
+  "entryPoint": "index.html",
+  "alternateEntryPoint": "index.shtml",
+  "offlineStyleGuide": "docs/daepa-brand-guidelines.html",
+  "contentMaster": "about-vision-mission.txt",
+  "dependencies": [],
+  "externalRuntimeRequests": [],
+  "mainStylesheets": [
+    "assets/daepa-brand.css",
+    "assets/daepa-site.css"
+  ],
+  "script": "assets/daepa-site.js",
+  "fontFormat": "WOFF2",
+  "license": "SIL Open Font License 1.1",
+  "standaloneAlternative": "index-standalone.html",
+  "standaloneMode": "CSS, JavaScript, SVG artwork and WOFF2 web fonts embedded in one HTML file"
+}

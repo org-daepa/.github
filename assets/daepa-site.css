@@ -1,0 +1,155 @@
+/*
+ * DAEPA SITE SYSTEM
+ * Reusable, dependency-free layout primitives and page components.
+ * Brand tokens and @font-face declarations are provided by daepa-brand.css.
+ */
+
+/* 1. Theme tokens --------------------------------------------------------- */
+:root {
+  color-scheme: light;
+  --site-bg: var(--daepa-ivory);
+  --site-ink: var(--daepa-navy);
+  --site-muted: var(--daepa-slate);
+  --site-line: rgb(23 40 58 / 16%);
+  --site-surface: rgb(255 255 255 / 32%);
+  --site-button-hover-bg: var(--daepa-navy);
+  --site-button-hover-ink: var(--daepa-ivory);
+  --site-container: 880px;
+  --site-gutter: 24px;
+  --site-radius-pill: 999px;
+  --site-transition: 180ms ease;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --site-bg: var(--daepa-navy);
+  --site-ink: var(--daepa-ivory);
+  --site-muted: #c1c9cf;
+  --site-line: rgb(247 245 239 / 18%);
+  --site-surface: rgb(255 255 255 / 3.5%);
+  --site-button-hover-bg: var(--daepa-ivory);
+  --site-button-hover-ink: var(--daepa-navy);
+}
+
+/* 2. Base and accessibility ------------------------------------------------ */
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--site-bg);
+  color: var(--site-ink);
+  font-family: var(--daepa-font-family, "Daepa Lato", Lato, Arial, sans-serif);
+  font-size: 16px;
+  font-weight: var(--daepa-body-weight, 400);
+  line-height: 1.65;
+  transition: background var(--site-transition), color var(--site-transition);
+}
+img, svg { max-width: 100%; }
+a { color: inherit; text-decoration-thickness: .08em; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: .14em; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--daepa-gold); outline-offset: 3px; }
+.d-visually-hidden {
+  position: absolute !important; width: 1px !important; height: 1px !important;
+  padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important;
+}
+.d-skip-link {
+  position: absolute; z-index: 100; top: .75rem; left: -9999px;
+  padding: .5rem .75rem; border: 1px solid var(--site-line);
+  background: var(--site-bg); color: var(--site-ink);
+}
+.d-skip-link:focus { left: .75rem; }
+
+/* 3. Reusable layout primitives ------------------------------------------- */
+.d-container { width: min(100% - (2 * var(--site-gutter)), var(--site-container)); margin-inline: auto; }
+.d-stack { display: flex; flex-direction: column; gap: var(--stack-gap, 1rem); }
+.d-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--cluster-gap, .75rem); }
+.d-grid { display: grid; grid-template-columns: repeat(var(--grid-columns, 2), minmax(0, 1fr)); gap: var(--grid-gap, 1.5rem); }
+.d-divider { border: 0; border-top: 1px solid var(--site-line); }
+.d-muted { color: var(--site-muted); }
+
+/* 4. Buttons --------------------------------------------------------------- */
+.d-button {
+  display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center;
+  gap: .45rem; min-height: 34px; padding: 7px 12px;
+  border: 1px solid var(--daepa-gold); border-radius: var(--site-radius-pill);
+  background: var(--daepa-gold); color: var(--daepa-navy);
+  font-size: .78rem; font-weight: 700; line-height: 1.2; text-decoration: none;
+  white-space: nowrap; cursor: pointer;
+  transition: background var(--site-transition), color var(--site-transition), border-color var(--site-transition), transform var(--site-transition);
+}
+.d-button:hover {
+  border-color: var(--site-button-hover-bg); background: var(--site-button-hover-bg);
+  color: var(--site-button-hover-ink); text-decoration: none;
+}
+.d-button:active { transform: translateY(1px); }
+.d-button__icon { display: block; flex: 0 0 14px; width: 14px; height: 14px; }
+.d-button--theme { appearance: none; }
+
+/* 5. Site header ----------------------------------------------------------- */
+.d-site-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  min-height: 104px; border-bottom: 1px solid var(--site-line);
+}
+.d-brand { display: inline-flex; align-items: center; min-width: 0; }
+.d-brand__logo { display: block; width: clamp(150px, 23vw, 205px); height: auto; }
+
+/* 6. Hero ------------------------------------------------------------------ */
+.d-site-main { padding: clamp(44px, 8vw, 78px) 0 62px; }
+.d-hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(112px, 17vh, 176px);
+  align-items: stretch; gap: clamp(16px, 3vw, 30px);
+  padding-bottom: 38px; border-bottom: 1px solid var(--site-line);
+}
+.d-hero__copy { max-width: 650px; }
+.d-hero__title {
+  max-width: 690px; margin: 0; font-size: clamp(1.55rem, 3.5vw, 2.35rem);
+  font-weight: 700; line-height: 1.2; letter-spacing: -.025em;
+}
+.d-hero__subtitle { margin: 11px 0 0; color: var(--site-muted); font-size: .86rem; font-weight: 400; line-height: 1.4; }
+.d-hero__emblem {
+  display: block; align-self: center; justify-self: end; width: min(17vh, 176px);
+  height: auto; max-width: 100%; max-height: 17vh; aspect-ratio: 1; object-fit: contain;
+}
+
+/* 7. Content sections ------------------------------------------------------ */
+.d-content-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 58px; padding-top: 12px; }
+.d-content-section { min-width: 0; padding: 26px 0 25px; border-bottom: 1px solid var(--site-line); }
+.d-content-section__title { margin: 0 0 9px; font-size: 1rem; font-weight: 700; letter-spacing: -.01em; }
+.d-content-section__body { max-width: 58ch; margin: 0; font-size: .98rem; }
+.d-principle-list {
+  display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0;
+  color: var(--site-muted); font-size: .92rem; list-style: none;
+}
+
+/* 8. Public destination note ---------------------------------------------- */
+.d-public-note {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 18px;
+  margin-top: 36px; padding-top: 19px; border-top: 1px solid var(--site-line);
+  color: var(--site-muted); font-size: .9rem;
+}
+.d-public-note__text { margin: 0; }
+
+/* 9. Footer ---------------------------------------------------------------- */
+.d-site-footer { display: flex; align-items: center; padding: 22px 0 32px; }
+.d-footer-lockup { display: block; width: clamp(142px, 18.8vw, 168px); max-width: 52vw; height: auto; }
+
+/* 10. Responsive behavior -------------------------------------------------- */
+@media (max-width: 620px) {
+  :root { --site-gutter: 17px; }
+  .d-site-header { min-height: 82px; }
+  .d-site-main { padding-top: 40px; }
+  .d-hero { grid-template-columns: minmax(0, 1fr) clamp(88px, 28vw, 112px); gap: 14px; align-items: center; }
+  .d-hero__emblem { width: min(17vh, 112px, 100%); height: auto; max-height: 17vh; }
+  .d-content-grid { grid-template-columns: 1fr; gap: 0; }
+}
+@media (max-width: 380px) {
+  .d-hero { grid-template-columns: minmax(0, 1fr) 88px; gap: 12px; }
+  .d-brand__logo { width: 150px; }
+  .d-button { padding-inline: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
